@@ -1,0 +1,67 @@
+* {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+div{
+    background-color: rgb(34, 66, 114);
+}
+
+h1{
+    background-color: #000000;
+    color: azure;
+    text-align: center;
+}
+h4{
+    background-color: #f5ff00;
+    color: #050505;
+    text-align: center;
+}
+.Page{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 50px;
+    grid-template-areas:  
+    "video1 video2 video3"
+    "audio1 audio2 audio3"
+    "imagem1 imagem2 imagem3";
+}
+.Imagem1{
+    grid-area: imagem1;
+    
+}
+.Imagem2{
+    grid-area: imagem2;
+}
+.Imagem3{
+    grid-area: imagem3;
+}
+.video1{
+    background-color: crimson;
+    grid-area: video1;
+}
+.video2{
+    background-color: crimson;
+    grid-area: video2;
+
+}
+.video3{
+    background-color: crimson;
+    grid-area: video3;
+
+}
+.audio1{
+    grid-area: audio1;
+}
+.audio2{
+    grid-area: audio2;
+}
+.audio3{
+    grid-area: audio3;
+
+}
+figcaption{
+    background-color: #f17f7f;
+}
+
